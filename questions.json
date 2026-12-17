@@ -1,0 +1,143 @@
+[
+  {
+    "id": "hem_erythropoiesis_01",
+    "subject": "Gematologiya",
+    "topic": "Eritropoez va eritrotsitlar",
+    "category": "Gematologiya • Fiziologiya",
+    "latin_tag": "Erythropoiesis & Erythrocytus",
+    "question": "Yetuk eritrotsitlar (qizil qon tanachalari) asosan qayerda hosil bo‘ladi?",
+    "options": [
+      { "id": "a", "text": "Taloq (Lien)" },
+      { "id": "b", "text": "Qizil suyak ko‘migi (Medulla ossea rubra)" },
+      { "id": "c", "text": "Jigar (Hepar)" }
+    ],
+    "correct_option_id": "b",
+    "wrong_feedback": "Taloq — qarigan eritrotsitlar makrofaglar tomonidan parchalanadigan markaz; ishlab chiqarish markazi esa qizil suyak ko‘migi!",
+    "board_steps": [
+      {
+        "step_title": "1-blok • Sintez markazi",
+        "diagram": "bone_marrow_flow",
+        "fact": "Kattalarda eritrotsitlar qizil suyak ko‘migida (umurtqa, to‘sh, qovurg‘a va chanoq suyaklarida) eritropoetin (EPO) ta’sirida yetiladi.",
+        "metric": "~2,5 mln / sek",
+        "mnemonic": "Qizil suyak ko‘migi = ishlab chiqarish sexi."
+      },
+      {
+        "step_title": "2-blok • Aylanma va umr davomiyligi",
+        "diagram": "rbc_cycle",
+        "fact": "Eritrotsit qon oqimida o‘rtacha 100–120 kun aylanadi, yadrosiz bo‘lib, gemoglobin (Hb) orqali O₂ va CO₂ tashishni ta’minlaydi.",
+        "metric": "100–120 kun",
+        "mnemonic": "Yadroning yo‘qligi — gemoglobin sig‘imi va moslashuvchanlik uchun muhim."
+      },
+      {
+        "step_title": "3-blok • Ko‘p adashiladigan farq",
+        "diagram": "spleen_clearance",
+        "fact": "Eski yoki shakli o‘zgargan eritrotsitlar taloq va jigardagi makrofaglar tomonidan fagotsitoz qilinadi — hosil bo‘lish bilan adashtirmang.",
+        "metric": "Imtihon eslatmasi",
+        "mnemonic": "Sintez (suyak ko‘migi) ≠ Destruksiya/utilizatsiya (taloq/RES)."
+      }
+    ]
+  },
+  {
+    "id": "cardio_coronary_02",
+    "subject": "Kardiologiya",
+    "topic": "Koronar qon aylanishi va diastola",
+    "category": "Kardiologiya • Fiziologiya",
+    "latin_tag": "Perfusio myocardii • Diastole",
+    "question": "Chap qorincha miokardi qon bilan asosan qaysi fazada yaxshiroq ta’minlanadi?",
+    "options": [
+      { "id": "a", "text": "Sistola vaqtida" },
+      { "id": "b", "text": "Diastola vaqtida" },
+      { "id": "c", "text": "Ikkala fazada bir xil" }
+    ],
+    "correct_option_id": "b",
+    "wrong_feedback": "Sistola paytida qisqargan miokard tolalari koronar tomirlarni siqib qo‘yadi — asosiy oqim diastolada kechadi!",
+    "board_steps": [
+      {
+        "step_title": "1-blok • Diastolik perfuziya",
+        "diagram": "coronary_diastole",
+        "fact": "Diastola davrida chap qorincha bo‘shashadi, intramural bosim pasayadi va aorta ildizidan koronar arteriyalarga qon oqimi kuchayadi.",
+        "metric": "Asosiy oqim: Diastola",
+        "mnemonic": "Mushak bo‘shashganda tomir qarshiligi kamayadi."
+      },
+      {
+        "step_title": "2-blok • Taxikardiya ta’siri",
+        "diagram": "hr_diastole_tradeoff",
+        "fact": "Yurak urish soni (YUS) keskin oshganda sikl qisqaradi va birinchi navbatda diastola davomiyligi kamayadi.",
+        "metric": "YUS ↑ → Diastola vaqti ↓",
+        "mnemonic": "Tez yurish diastolik ta’minot vaqtini qisqartiradi."
+      }
+    ]
+  },
+  {
+    "id": "renal_gfr_03",
+    "subject": "Nefrologiya",
+    "topic": "Koptokcha filtratsiyasi (GFR)",
+    "category": "Nefrologiya • Fiziologiya",
+    "latin_tag": "Glomerulus • Afferent & Efferent arteriola",
+    "question": "Afferent (keluvchi) arteriolaning torayishi (vazokonstriksiya) koptokcha filtratsiya tezligiga (GFR) qanday ta’sir qiladi?",
+    "options": [
+      { "id": "a", "text": "GFR ni oshiradi" },
+      { "id": "b", "text": "GFR ni kamaytiradi" },
+      { "id": "c", "text": "O‘zgartirmaydi" }
+    ],
+    "correct_option_id": "b",
+    "wrong_feedback": "Afferent arteriola toraysa, koptokcha kapillyarlariga kiradigan qon oqimi va gidrostatik bosim kamayadi → GFR pasayadi.",
+    "board_steps": [
+      {
+        "step_title": "1-blok • Kirish bosimi va filtratsiya",
+        "diagram": "default_scheme",
+        "fact": "Koptokcha kapillyarlaridagi gidrostatik bosim filtratsiyaning asosiy harakatlantiruvchi kuchi hisoblanadi.",
+        "metric": "Afferent torayishi → GFR ↓",
+        "mnemonic": "Kirish «kran»i qisilsa, ichki bosim tushadi."
+      }
+    ]
+  },
+  {
+    "id": "neuro_synapse_04",
+    "subject": "Neyrofiziologiya",
+    "topic": "Sinaptik uzatish va Ca²⁺ roli",
+    "category": "Neyrofiziologiya",
+    "latin_tag": "Transmissio synaptica • Ca2+",
+    "question": "Presinaptik terminalga nerv impulsi yetib kelganda neyromediator ajralishini bevosita ishga tushiruvchi ion qaysi?",
+    "options": [
+      { "id": "a", "text": "Kaliy (K⁺)" },
+      { "id": "b", "text": "Kaltsiy (Ca²⁺)" },
+      { "id": "c", "text": "Xlor (Cl⁻)" }
+    ],
+    "correct_option_id": "b",
+    "wrong_feedback": "Depolyarizatsiya natijasida kuchlanishga bog‘liq Ca²⁺ kanallari ochiladi va Ca²⁺ kirishi vezikulalar ekzotsitozini faollashtiradi.",
+    "board_steps": [
+      {
+        "step_title": "1-blok • Ca²⁺ kirishi va ekzotsitoz",
+        "diagram": "default_scheme",
+        "fact": "Presinaptik membranaga Ca²⁺ kirishi sinaptik pufakchalarning (vezikulalarning) membrana bilan qo‘shilishini va mediator chiqishini tezlashtiradi.",
+        "metric": "Ca²⁺ → Vezikula ekzotsitozi",
+        "mnemonic": "Ca²⁺ — sinaptik uzatish «kaliti»."
+      }
+    ]
+  },
+  {
+    "id": "pharm_firstpass_05",
+    "subject": "Farmakologiya",
+    "topic": "Birlamchi metabolizm ('first-pass')",
+    "category": "Farmakologiya • Farmakokinetika",
+    "latin_tag": "Effectus 'first-pass' • Vena portae",
+    "question": "Peroral (ichga) qabul qilingan dori vositasining jigar orqali birlamchi metabolizmi («first-pass» effekti) qaysi tizim orqali o‘tadi?",
+    "options": [
+      { "id": "a", "text": "Darvoza venasi (Vena portae hepatis)" },
+      { "id": "b", "text": "Ko‘krak limfa yo‘li (Ductus thoracicus)" },
+      { "id": "c", "text": "O‘pka venalari" }
+    ],
+    "correct_option_id": "a",
+    "wrong_feedback": "Ichakdan so‘rilgan moddalar (ayrim lipid/limfatik yo‘ldan tashqari) vena portae orqali jigarga boradi.",
+    "board_steps": [
+      {
+        "step_title": "1-blok • Portal yo‘l va biokiraolishlik",
+        "diagram": "default_scheme",
+        "fact": "Jigarda kuchli parchalanadigan dorilarning tizimli qon oqimiga yetib boradigan ulushi kamayishi mumkin.",
+        "metric": "Ichak → V. portae → Jigar",
+        "mnemonic": "Peroral yo‘l ko‘pincha jigar «filtr»idan o‘tadi."
+      }
+    ]
+  }
+]
